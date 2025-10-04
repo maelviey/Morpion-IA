@@ -1,0 +1,10 @@
+# --- Python ---
+__pycache__/
+
+# --- Dossiers de configuration ---
+.idea/
+.vscode/
+
+# --- Fichiers temporaires / cache ---
+*.log
+*.tmp
